@@ -1,0 +1,20 @@
+{
+  "name": "yol",
+  "version": "1.0.0",
+  "description": "Drag-and-drop kanban task board for Obsidian",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production",
+    "install-plugin": "mkdir -p \"$HOME/vault/.obsidian/plugins/yol\" && cp main.js manifest.json styles.css \"$HOME/vault/.obsidian/plugins/yol/\""
+  },
+  "keywords": ["obsidian", "kanban", "tasks"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.20.0",
+    "obsidian": "latest",
+    "typescript": "^5.4.0"
+  }
+}

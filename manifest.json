@@ -1,0 +1,9 @@
+{
+  "id": "yol",
+  "name": "Yol",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Drag-and-drop kanban task board that scans your vault for tasks by tag.",
+  "author": "rwxsb",
+  "isDesktopOnly": false
+}

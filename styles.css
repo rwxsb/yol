@@ -1,0 +1,152 @@
+.yol-container {
+  height: 100%;
+  overflow: hidden;
+}
+
+.yol-board {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  overflow-x: auto;
+  height: 100%;
+  align-items: flex-start;
+}
+
+.yol-column {
+  min-width: 260px;
+  max-width: 300px;
+  background: var(--background-secondary);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  max-height: calc(100vh - 100px);
+}
+
+.yol-column-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.yol-column-title {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.yol-column-count {
+  background: var(--background-modifier-border);
+  border-radius: 10px;
+  padding: 2px 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.yol-card-list {
+  padding: 8px;
+  min-height: 60px;
+  flex: 1;
+  overflow-y: auto;
+  transition: background 0.15s ease;
+}
+
+.yol-card-list.yol-drop-active {
+  background: var(--background-modifier-hover);
+  border-radius: 0 0 8px 8px;
+}
+
+.yol-card {
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin-bottom: 6px;
+  cursor: grab;
+  transition: box-shadow 0.15s ease, opacity 0.15s ease;
+}
+
+.yol-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.yol-card.yol-card-dragging {
+  opacity: 0.4;
+  cursor: grabbing;
+}
+
+.yol-card-text {
+  font-size: 13px;
+  line-height: 1.4;
+  margin-bottom: 6px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.yol-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 4px;
+}
+
+.yol-tag {
+  font-size: 11px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  opacity: 0.85;
+}
+
+.yol-card-source {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.yol-card-link {
+  cursor: pointer;
+  text-decoration: underline;
+  color: var(--text-muted);
+}
+
+.yol-card-link:hover {
+  color: var(--text-accent);
+}
+
+.yol-show-more {
+  text-align: center;
+  padding: 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.yol-show-more:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.yol-popup-text {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+  white-space: pre-wrap;
+}
+
+.yol-popup-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.yol-popup-source {
+  font-size: 12px;
+  color: var(--text-muted);
+}
